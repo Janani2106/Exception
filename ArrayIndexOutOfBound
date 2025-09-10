@@ -1,0 +1,14 @@
+public class ArrayIndexExceptionExample {
+    public static void main(String[] args) {
+        int[] numbers = {1, 2, 3, 4, 5};
+
+        try {
+            // Intentionally access an invalid index to cause exception
+            System.out.println("Accessing element at index 10: " + numbers[10]);
+        } catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Exception caught: " + e);
+        }
+
+        System.out.println("Program continues after exception handling.");
+    }
+}
